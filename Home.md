@@ -2,10 +2,6 @@
 
 <h3 align="center">SuperCom 超级串口调试工具</h3>
 
-
-> SuperCom 是**超级串口调试工具**，用于 Window 串口日志的采集、存储、可视化等功能。**免费开源！**
-
-
 # 目录
 
 - [关于 SuperCom](https://github.com/SuperStudio/SuperCom/wiki/01_Home)
